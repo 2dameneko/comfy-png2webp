@@ -44,3 +44,4 @@ Thumbs.db
 # Ignore ALL subfolders 
 # entirely and only track files in the root directory.
 /*/
+!/misc
